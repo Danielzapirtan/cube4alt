@@ -11,3 +11,11 @@ for (let row = 0; row < 3; row++) {
   hyperface.appendChild(rowEl);
 }
 
+const solved = [];
+for (let col = 0; col < 8; col++) {
+  const solvedln = [];
+  for (let sq = 0; sq < 27; sq++) {
+    solvedln.push(col);
+  }
+solved.push(solvedln);
+
