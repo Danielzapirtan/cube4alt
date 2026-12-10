@@ -17,5 +17,6 @@ for (let col = 0; col < 8; col++) {
   for (let sq = 0; sq < 27; sq++) {
     solvedln.push(col);
   }
-solved.push(solvedln);
+  solved.push(solvedln);
+}
 
